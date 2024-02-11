@@ -1,5 +1,5 @@
 # Target board
-[akizukidenshi STM32xxx(2,200 ~ 2,980 Yen)](https://akizukidenshi.com/catalog/goods/search.aspx?search=x&keyword=Nucleo&search=search)
+[marutsu STM32L053R8(2,200 ~ 2,980 Yen)](https://www.marutsu.co.jp/pc/i/13537497/)
 
 # IDE
 [uVision](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://www.keil.com/appnotes/files/apnt_321_v0.96.pdf)

@@ -2,7 +2,7 @@
 [marutsu STM32L053R8(2,721.53 Yen)](https://www.marutsu.co.jp/pc/i/13537497/)
 
 # IDE
-[uVision](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://www.keil.com/appnotes/files/apnt_321_v0.96.pdf)
+[uVision](https://www.keil.com/demo/eval/arm.htm)
 
 [STM32 CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html#overview)
 

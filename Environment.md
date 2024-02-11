@@ -7,4 +7,4 @@
 [STM32 CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html#overview)
 
 # License
-[STM32, Keil uVision](https://www.st.com/en/partner-products-and-services/free-arm-keil-mdk-for-stm32c0-stm32f0-stm32l0-and-stm32g0.html)
+[Free Arm Keil MDK for STM32C0, STM32F0, STM32L0 and STM32G0](https://www.st.com/en/partner-products-and-services/free-arm-keil-mdk-for-stm32c0-stm32f0-stm32l0-and-stm32g0.html)

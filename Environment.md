@@ -1,2 +1,2 @@
 # Target board
-[akizukidenshi](https://akizukidenshi.com/catalog/g/g110175/)
+[akizukidenshi(2,800 Yen)](https://akizukidenshi.com/catalog/g/g110175/)

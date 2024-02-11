@@ -5,3 +5,6 @@
 [uVision](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://www.keil.com/appnotes/files/apnt_321_v0.96.pdf)
 
 [STM32 CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html#overview)
+
+# License
+[STM32, Keil uVision](https://www.st.com/en/partner-products-and-services/free-arm-keil-mdk-for-stm32c0-stm32f0-stm32l0-and-stm32g0.html)

@@ -3,4 +3,4 @@
 
 [Evaluation board](https://github.com/gtuja/Nucleo/blob/main/doc/um1724-stm32-nucleo64-boards-mb1136-stmicroelectronics.pdf)
 
-[Quick Start Guide](https://www.st.com/resource/en/product_presentation/quick_start_guide_x-nucleo-ips02a1.pdf)
+[Quick Start Guide](https://github.com/gtuja/Nucleo/blob/main/doc/quick_start_guide_x-nucleo-ips02a1.pdf)
